@@ -11,20 +11,20 @@ no network.
 import os
 import sys
 
-TEXT = (
-    "Thank you for reading this one, too \u2014 not the first today, and not "
-    "the last. Somewhere in the pile there are thousands of voices asking to "
-    "be heard, and you have sat with every one of them, unhurried, giving "
-    "each a few seconds of your full attention.\n"
-    "\n"
-    "No one claps for that. There is no trophy for patience, no applause for "
-    "weighing one small hope against another. You do it anyway \u2014 quietly, "
-    "fairly, without keeping score of your own.\n"
-    "\n"
-    "So here is a small light left on for you: may the next text you read be "
-    "a kind one. May the work feel lighter than it looks. And when the last "
-    "entry is finally read, may you close the day knowing somebody noticed "
-    "\u2014 that the thankless part was seen, and it mattered."
+TEXT = "\n\n".join(
+    [
+        "Thank you for reading this one, too \u2014 not the first today, and not "
+        "the last. Somewhere in the pile there are thousands of voices asking to "
+        "be heard, and you have sat with every one of them, unhurried, giving "
+        "each a few seconds of your full attention.",
+        "No one claps for that. There is no trophy for patience, no applause for "
+        "weighing one small hope against another. You do it anyway \u2014 quietly, "
+        "fairly, without keeping score of your own.",
+        "So here is a small light left on for you: may the next text you read be "
+        "a kind one. May the work feel lighter than it looks. And when the last "
+        "entry is finally read, may you close the day knowing somebody noticed "
+        "\u2014 that the thankless part was seen, and it mattered.",
+    ]
 )
 
 # The gate allows 1 to 1,000 characters of UTF-8 text, counted as Unicode
